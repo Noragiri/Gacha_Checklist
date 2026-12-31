@@ -1,0 +1,32 @@
+# Gacha Checklist
+
+A Windows tray app for ticking off gacha dailies. Each game unticks itself at its server's daily reset, read from
+[gachalist.com/daily-resets](https://gachalist.com/daily-resets).
+
+## Use
+
+- The tray icon shows how many dailies are left, or a green tick when all are done. Click it to open the list.
+- **Add game** searches the games on gachalist.com. Click a game in the list to tick or untick it, or drag it to change the order.
+- If a game has several servers you pick yours when adding it; the one for EU is listed first.
+- The `…` button (or a right-click) on a game changes its server or time, opens its page, or removes it.
+- The gear button opens **Settings**: add any number of reminders, at a time of day or some hours before each reset.
+- Right-click the tray icon for **Settings**, **Start with Windows**, updating reset times, and **Exit**.
+
+## Where reset times come from
+
+The site has no API, so the app reads the page. It suggests the first of these servers that is live and has a time:
+Europe, NA/EU, West, Global. You can pick any other server, or type a time yourself.
+Times are read again once a day; if the site cannot be reached, the saved ones are used.
+
+The list is stored in `%APPDATA%\GachaChecklist\data.json`.
+
+## Build
+
+Needs the .NET 10 SDK. Exit the running app first, or its exe cannot be replaced.
+
+```powershell
+dotnet test tests\GachaChecklist.Tests
+dotnet publish src\GachaChecklist -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true -p:DebugType=none -o publish
+```
+
+To try a build without touching your real list or the Windows startup entry, set `GACHA_CHECKLIST_DATA` to another folder.

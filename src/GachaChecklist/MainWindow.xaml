@@ -1,0 +1,200 @@
+<Window x:Class="GachaChecklist.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Gacha Checklist" Width="400" Height="560"
+        WindowStyle="None" ResizeMode="NoResize" ShowInTaskbar="False" Topmost="True"
+        Background="#1E2027" Foreground="#F1F2F5" FontFamily="Segoe UI" FontSize="14">
+    <Window.Resources>
+        <ResourceDictionary Source="Styles.xaml" />
+    </Window.Resources>
+
+    <Grid Margin="16">
+        <!-- Checklist -->
+        <DockPanel x:Name="ListPage">
+            <DockPanel DockPanel.Dock="Top" Margin="0,0,0,12">
+                <Button DockPanel.Dock="Right" Style="{StaticResource Quiet}" Margin="4,0,0,0" VerticalAlignment="Center"
+                        Content="&#xE713;" FontFamily="Segoe Fluent Icons, Segoe MDL2 Assets" FontSize="16" Padding="8,9"
+                        Click="ShowSettingsPage" AutomationProperties.Name="Settings" />
+                <Button DockPanel.Dock="Right" Style="{StaticResource Surface}" Margin="0"
+                        VerticalAlignment="Center" Content="Add game" Click="ShowAddPage" />
+                <StackPanel>
+                    <TextBlock Text="Dailies" FontSize="22" FontWeight="SemiBold" />
+                    <TextBlock x:Name="Summary" Foreground="{StaticResource Muted}" />
+                </StackPanel>
+            </DockPanel>
+            <TextBlock x:Name="StatusText" DockPanel.Dock="Bottom" Margin="0,10,0,0" FontSize="12"
+                       Foreground="{StaticResource Muted}" TextWrapping="Wrap" />
+            <Grid>
+                <TextBlock x:Name="EmptyText" Text="Add the games you play. Each one is unticked again at its server's daily reset."
+                           Foreground="{StaticResource Muted}" TextWrapping="Wrap" TextAlignment="Center"
+                           VerticalAlignment="Center" Margin="40,0" />
+                <ScrollViewer x:Name="RowScroll" VerticalScrollBarVisibility="Auto">
+                    <ItemsControl x:Name="RowList" Focusable="False" VerticalAlignment="Top"
+                                  PreviewMouseLeftButtonDown="RowPressed" PreviewMouseMove="RowMouseMove"
+                                  PreviewMouseLeftButtonUp="RowReleased" LostMouseCapture="RowCaptureLost">
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <Grid>
+                                    <Grid.ContextMenu>
+                                        <!-- Set the font here, or the menu inherits the icon font of the button that opens it. -->
+                                        <ContextMenu Opened="RowMenuOpened" FontFamily="Segoe UI" FontSize="14">
+                                            <MenuItem Header="Change server or time" Click="EditRow" />
+                                            <MenuItem Header="Open on gachalist.com" Click="OpenRowPage" />
+                                            <MenuItem Header="Remove" Click="RemoveRow" />
+                                        </ContextMenu>
+                                    </Grid.ContextMenu>
+                                    <Button x:Name="RowButton" Style="{StaticResource Surface}" Padding="10,9,44,9" Click="ToggleRow"
+                                            AutomationProperties.Name="{Binding Name}" AutomationProperties.HelpText="{Binding Detail}">
+                                        <DockPanel x:Name="RowBody">
+                                            <Border x:Name="Check" Width="22" Height="22" CornerRadius="11" BorderThickness="2"
+                                                    BorderBrush="#6C7282" Margin="0,0,12,0">
+                                                <Path x:Name="Tick" Data="M 4.5,9.5 L 7.8,12.6 L 13.6,6" Stroke="White" StrokeThickness="2"
+                                                      StrokeStartLineCap="Round" StrokeEndLineCap="Round" StrokeLineJoin="Round"
+                                                      Visibility="Hidden" />
+                                            </Border>
+                                            <Border Width="40" Height="40" CornerRadius="9" Background="#3B404E" Margin="0,0,12,0">
+                                                <Grid>
+                                                    <TextBlock Text="{Binding Initial}" FontSize="18" FontWeight="SemiBold"
+                                                               HorizontalAlignment="Center" VerticalAlignment="Center" />
+                                                    <Border CornerRadius="9">
+                                                        <Border.Background>
+                                                            <ImageBrush ImageSource="{Binding Icon}" Stretch="UniformToFill" />
+                                                        </Border.Background>
+                                                    </Border>
+                                                </Grid>
+                                            </Border>
+                                            <StackPanel VerticalAlignment="Center">
+                                                <TextBlock Text="{Binding Name}" FontWeight="SemiBold" TextTrimming="CharacterEllipsis" />
+                                                <TextBlock Text="{Binding Detail}" FontSize="12" Foreground="{StaticResource Muted}"
+                                                           TextTrimming="CharacterEllipsis" />
+                                            </StackPanel>
+                                        </DockPanel>
+                                    </Button>
+                                    <Button Style="{StaticResource Quiet}" Content="&#xE712;" FontFamily="Segoe Fluent Icons, Segoe MDL2 Assets"
+                                            HorizontalAlignment="Right" VerticalAlignment="Center" Margin="0,0,8,6"
+                                            Click="OpenRowMenu" AutomationProperties.Name="{Binding Name, StringFormat='Options for {0}'}" />
+                                </Grid>
+                                <DataTemplate.Triggers>
+                                    <DataTrigger Binding="{Binding IsDone}" Value="True">
+                                        <Setter TargetName="Check" Property="Background" Value="{StaticResource Done}" />
+                                        <Setter TargetName="Check" Property="BorderBrush" Value="{StaticResource Done}" />
+                                        <Setter TargetName="Tick" Property="Visibility" Value="Visible" />
+                                        <Setter TargetName="RowBody" Property="Opacity" Value="0.6" />
+                                    </DataTrigger>
+                                    <DataTrigger Binding="{Binding IsDragging}" Value="True">
+                                        <Setter TargetName="RowButton" Property="Background" Value="#454B5C" />
+                                    </DataTrigger>
+                                </DataTemplate.Triggers>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                </ScrollViewer>
+            </Grid>
+        </DockPanel>
+
+        <!-- Add a game -->
+        <DockPanel x:Name="AddPage" Visibility="Collapsed">
+            <DockPanel DockPanel.Dock="Top" Margin="0,0,0,12">
+                <Button DockPanel.Dock="Right" Style="{StaticResource Quiet}" Content="Cancel" Click="ShowListPage" />
+                <TextBlock Text="Add game" FontSize="22" FontWeight="SemiBold" />
+            </DockPanel>
+            <TextBox x:Name="SearchBox" DockPanel.Dock="Top" Margin="0,0,0,10" TextChanged="SearchChanged" KeyDown="SearchKeyDown"
+                     AutomationProperties.Name="Search for a game" />
+            <TextBlock x:Name="AddMessage" DockPanel.Dock="Top" Margin="0,0,0,10" Foreground="{StaticResource Muted}" TextWrapping="Wrap" />
+            <ScrollViewer VerticalScrollBarVisibility="Auto">
+                <ItemsControl x:Name="Results" Focusable="False">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <Button Style="{StaticResource Surface}" Content="{Binding}" Click="PickResult" />
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </ScrollViewer>
+        </DockPanel>
+
+        <!-- Settings -->
+        <DockPanel x:Name="SettingsPage" Visibility="Collapsed">
+            <DockPanel DockPanel.Dock="Top" Margin="0,0,0,12">
+                <Button DockPanel.Dock="Right" Style="{StaticResource Quiet}" Content="Back" Click="ShowListPage" />
+                <TextBlock Text="Settings" FontSize="22" FontWeight="SemiBold" />
+            </DockPanel>
+            <ScrollViewer VerticalScrollBarVisibility="Auto">
+                <StackPanel>
+                    <TextBlock Text="Reminders" FontWeight="SemiBold" />
+                    <TextBlock x:Name="ReminderHint" Foreground="{StaticResource Muted}" TextWrapping="Wrap" Margin="0,2,0,10" />
+                    <ItemsControl x:Name="ReminderList" Focusable="False">
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <Border Background="{StaticResource Card}" CornerRadius="8" Padding="12,4,4,4" Margin="0,0,0,6">
+                                    <DockPanel>
+                                        <Button DockPanel.Dock="Right" Style="{StaticResource Quiet}" Content="Remove" Click="RemoveReminder"
+                                                AutomationProperties.Name="{Binding Text, StringFormat='Remove {0}'}" />
+                                        <TextBlock Text="{Binding Text}" VerticalAlignment="Center" />
+                                    </DockPanel>
+                                </Border>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                    <Grid Margin="0,10,0,0">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="90" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="8" />
+                            <RowDefinition Height="Auto" />
+                        </Grid.RowDefinitions>
+                        <TextBlock Text="Every day at (HH:mm)" VerticalAlignment="Center" />
+                        <TextBox x:Name="DailyTime" Grid.Column="1" KeyDown="DailyTimeKeyDown" AutomationProperties.Name="Daily reminder time" />
+                        <Button Grid.Column="2" Style="{StaticResource Surface}" Margin="8,0,0,0" Content="Add" Click="AddDailyReminder"
+                                AutomationProperties.Name="Add daily reminder" />
+                        <TextBlock Grid.Row="2" Text="Hours before each reset" VerticalAlignment="Center" />
+                        <TextBox x:Name="HoursBefore" Grid.Row="2" Grid.Column="1" KeyDown="HoursBeforeKeyDown"
+                                 AutomationProperties.Name="Reminder hours before reset" />
+                        <Button Grid.Row="2" Grid.Column="2" Style="{StaticResource Surface}" Margin="8,0,0,0" Content="Add" Click="AddHoursReminder"
+                                AutomationProperties.Name="Add hours reminder" />
+                    </Grid>
+                    <TextBlock x:Name="ReminderError" Foreground="#FF9A9A" FontSize="12" Margin="0,6,0,0" />
+                    <TextBlock Text="Startup" FontWeight="SemiBold" Margin="0,14,0,4" />
+                    <CheckBox x:Name="StartupBox" Content="Start with Windows" Click="StartupClicked" />
+                </StackPanel>
+            </ScrollViewer>
+        </DockPanel>
+
+        <!-- Choose a server or type a time -->
+        <DockPanel x:Name="RegionPage" Visibility="Collapsed">
+            <DockPanel DockPanel.Dock="Top" Margin="0,0,0,4">
+                <Button DockPanel.Dock="Right" Style="{StaticResource Quiet}" Content="Cancel" VerticalAlignment="Top" Click="ShowListPage" />
+                <TextBlock x:Name="RegionTitle" FontSize="22" FontWeight="SemiBold" TextWrapping="Wrap" />
+            </DockPanel>
+            <TextBlock x:Name="RegionMessage" DockPanel.Dock="Top" Margin="0,0,0,12" Foreground="{StaticResource Muted}" TextWrapping="Wrap" />
+            <StackPanel DockPanel.Dock="Bottom" Margin="0,10,0,0">
+                <TextBlock Text="Or enter the reset in your local time (HH:mm)" Margin="0,0,0,6" />
+                <DockPanel>
+                    <Button DockPanel.Dock="Right" Style="{StaticResource Surface}" Margin="8,0,0,0" Content="Use this time" Click="UseCustomTime" />
+                    <TextBox x:Name="CustomTime" KeyDown="CustomTimeKeyDown" AutomationProperties.Name="Local reset time" />
+                </DockPanel>
+                <TextBlock x:Name="CustomError" Foreground="#FF9A9A" FontSize="12" Margin="0,6,0,0" />
+            </StackPanel>
+            <ScrollViewer VerticalScrollBarVisibility="Auto">
+                <ItemsControl x:Name="Regions" Focusable="False">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <Button Style="{StaticResource Surface}" Click="PickRegion" AutomationProperties.Name="{Binding Region.Name}">
+                                <DockPanel>
+                                    <TextBlock DockPanel.Dock="Right" Text="{Binding Time}" Foreground="{StaticResource Muted}" />
+                                    <TextBlock TextTrimming="CharacterEllipsis">
+                                        <Run Text="{Binding Region.Name, Mode=OneTime}" />
+                                        <Run Text="{Binding Note, Mode=OneTime}" Foreground="#5FD39B" />
+                                    </TextBlock>
+                                </DockPanel>
+                            </Button>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </ScrollViewer>
+        </DockPanel>
+    </Grid>
+</Window>

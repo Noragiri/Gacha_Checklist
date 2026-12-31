@@ -1,0 +1,29 @@
+<Window x:Class="GachaChecklist.ReminderWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Gacha reminder" Width="360" SizeToContent="Height"
+        WindowStyle="None" ResizeMode="NoResize" ShowInTaskbar="False" Topmost="True" ShowActivated="False"
+        Background="#1E2027" Foreground="#F1F2F5" FontFamily="Segoe UI" FontSize="14">
+    <Window.Resources>
+        <ResourceDictionary Source="Styles.xaml" />
+    </Window.Resources>
+    <StackPanel Margin="16">
+        <TextBlock x:Name="Heading" FontSize="18" FontWeight="SemiBold" Margin="0,0,0,10" />
+        <ScrollViewer VerticalScrollBarVisibility="Auto" MaxHeight="300">
+            <ItemsControl x:Name="Lines" Focusable="False">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <StackPanel Margin="0,0,0,8">
+                            <TextBlock Text="{Binding Name}" FontWeight="SemiBold" TextTrimming="CharacterEllipsis" />
+                            <TextBlock Text="{Binding Detail}" FontSize="12" Foreground="{StaticResource Muted}" />
+                        </StackPanel>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+        </ScrollViewer>
+        <UniformGrid Columns="2" Margin="-3,6,-3,0">
+            <Button Style="{StaticResource Surface}" HorizontalContentAlignment="Center" Margin="3,0" Content="Open checklist" Click="OpenClicked" />
+            <Button Style="{StaticResource Surface}" HorizontalContentAlignment="Center" Margin="3,0" Content="Close" Click="CloseClicked" />
+        </UniformGrid>
+    </StackPanel>
+</Window>
