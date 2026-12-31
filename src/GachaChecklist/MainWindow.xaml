@@ -159,6 +159,10 @@
                     <TextBlock x:Name="ReminderError" Foreground="#FF9A9A" FontSize="12" Margin="0,6,0,0" />
                     <TextBlock Text="Startup" FontWeight="SemiBold" Margin="0,14,0,4" />
                     <CheckBox x:Name="StartupBox" Content="Start with Windows" Click="StartupClicked" />
+                    <TextBlock Text="Turn off" FontWeight="SemiBold" Margin="0,14,0,0" />
+                    <TextBlock Text="You will not be reminded until you start the app again." Foreground="{StaticResource Muted}"
+                               TextWrapping="Wrap" Margin="0,2,0,10" />
+                    <Button Style="{StaticResource Surface}" HorizontalAlignment="Left" Content="Exit Gacha Checklist" Click="ExitClicked" />
                 </StackPanel>
             </ScrollViewer>
         </DockPanel>

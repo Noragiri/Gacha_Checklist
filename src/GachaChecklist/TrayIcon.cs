@@ -25,6 +25,7 @@ public sealed class TrayIcon : IDisposable
         menu.Items.Add(new ToolStripSeparator());
         menu.Items.Add("Exit", null, (_, _) => ExitRequested?.Invoke());
         menu.Opening += (_, _) => _startup.Checked = data.StartWithWindows;
+        menu.Opened += (_, _) => KeepOffTaskbar(menu);
 
         _icon.ContextMenuStrip = menu;
         _icon.MouseDown += (_, e) => { if (e.Button == MouseButtons.Left) Pressed?.Invoke(); };
@@ -60,6 +61,15 @@ public sealed class TrayIcon : IDisposable
     {
         _icon.Visible = false;
         _icon.Dispose();
+    }
+
+    // Windows Forms lets a tray menu overlap the taskbar, which can then cover the last item.
+    private static void KeepOffTaskbar(ContextMenuStrip menu)
+    {
+        var area = Screen.FromControl(menu).WorkingArea;
+        menu.Location = new Point(
+            Math.Max(area.Left, Math.Min(menu.Left, area.Right - menu.Width)),
+            Math.Max(area.Top, Math.Min(menu.Top, area.Bottom - menu.Height)));
     }
 
     private static Icon Draw(int count)

@@ -43,6 +43,7 @@ public partial class App : Application
         Autostart.Apply(_store.Data.StartWithWindows);
 
         _window = new MainWindow(_checklist);
+        _window.ExitRequested += Shutdown;
         _reminder = new ReminderWindow();
         _reminder.OpenRequested += _window.Open;
         _tray = new TrayIcon(_store.Data);

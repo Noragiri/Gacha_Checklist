@@ -15,6 +15,7 @@ It needs 64-bit Windows; .NET is bundled, so there is nothing else to install.
 - If a game has several servers you pick yours when adding it; the one for EU is listed first.
 - The `…` button (or a right-click) on a game changes its server or time, opens its page, or removes it.
 - The gear button opens **Settings**: add any number of reminders, at a time of day or some hours before each reset.
+- To turn the app off, use **Exit Gacha Checklist** in Settings, or **Exit** in the tray menu.
 - Right-click the tray icon for **Settings**, **Start with Windows**, updating reset times, and **Exit**.
 
 ## Where reset times come from

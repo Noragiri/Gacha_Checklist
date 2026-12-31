@@ -43,6 +43,8 @@ public partial class MainWindow : Window
         PreviewKeyDown += OnPreviewKeyDown;
     }
 
+    public event Action? ExitRequested;
+
     /// <summary>Pressing the tray icon takes focus, so the window may have hidden itself an instant earlier.</summary>
     public bool IsOpenOrJustClosed => IsVisible || DateTime.UtcNow - _hiddenAt < TimeSpan.FromMilliseconds(250);
 
@@ -77,7 +79,7 @@ public partial class MainWindow : Window
 
     protected override void OnClosing(CancelEventArgs e)
     {
-        // Alt+F4 hides the window; the tray menu is what exits the app.
+        // Alt+F4 hides the window; the tray menu and the settings page are what exit the app.
         e.Cancel = true;
         Hide();
     }
@@ -390,6 +392,8 @@ public partial class MainWindow : Window
     }
 
     private void StartupClicked(object sender, RoutedEventArgs e) => _checklist.StartWithWindows = StartupBox.IsChecked == true;
+
+    private void ExitClicked(object sender, RoutedEventArgs e) => ExitRequested?.Invoke();
 
     private static bool TryParseTime(string text, out TimeOnly time) =>
         TimeOnly.TryParseExact(text.Trim(), ["H:mm", "HH:mm"], CultureInfo.InvariantCulture, DateTimeStyles.None, out time);
