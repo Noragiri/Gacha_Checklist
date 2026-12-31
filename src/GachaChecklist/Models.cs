@@ -59,6 +59,9 @@ public sealed class TrackedGame
     /// <summary>Reminders due up to this moment are dealt with, so each one is shown only once.</summary>
     public DateTimeOffset? RemindedAt { get; set; }
 
+    /// <summary>The shortcut or program the user chose to start the game with, or null to look for its shortcut.</summary>
+    public string? LaunchPath { get; set; }
+
     public DateTimeOffset LastReset(DateTimeOffset now)
     {
         var today = new DateTimeOffset(now.UtcDateTime.Date + ResetUtc.ToTimeSpan(), TimeSpan.Zero);

@@ -140,6 +140,12 @@ public sealed class Checklist
         Commit();
     }
 
+    public void SetLaunchPath(TrackedGame game, string path)
+    {
+        game.LaunchPath = path;
+        _store.Save();
+    }
+
     /// <summary>The reminders, daily times first.</summary>
     public IReadOnlyList<Reminder> Reminders =>
         [.. _store.Data.Reminders.OrderBy(r => r.DailyAt is null).ThenBy(r => r.DailyAt).ThenByDescending(r => r.HoursBefore)];

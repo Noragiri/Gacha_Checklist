@@ -1,10 +1,12 @@
 using System.ComponentModel;
 using System.Diagnostics;
 using System.Globalization;
+using System.IO;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Input;
 using System.Windows.Threading;
+using Microsoft.Win32;
 
 namespace GachaChecklist;
 
@@ -12,6 +14,22 @@ namespace GachaChecklist;
 public partial class MainWindow : Window
 {
     private sealed record RegionChoice(RegionInfo Region, string Time, string Note);
+
+    private sealed record LaunchChoice(LaunchOption Option, string Note)
+    {
+        /// <summary>Where the shortcut is; in the Start menu that is usually a folder named after the launcher.</summary>
+        public string Folder
+        {
+            get
+            {
+                var folder = Path.GetDirectoryName(Option.Path) ?? "";
+                return folder == Environment.GetFolderPath(Environment.SpecialFolder.Programs)
+                    || folder == Environment.GetFolderPath(Environment.SpecialFolder.CommonPrograms) ? "Start menu"
+                    : Path.GetFileName(folder) is { Length: > 0 } name ? name
+                    : Option.Path;
+            }
+        }
+    }
 
     private sealed record ReminderItem(Reminder Reminder)
     {
@@ -27,6 +45,9 @@ public partial class MainWindow : Window
     private GameRow? _pressedRow;
     private double _pressedAt;
     private bool _dragging;
+    private TrackedGame? _launching;
+    private bool _playOncePicked;
+    private bool _browsing;
 
     public MainWindow(Checklist checklist)
     {
@@ -38,7 +59,7 @@ public partial class MainWindow : Window
         UpdateSummary();
         UpdateStatus();
 
-        Deactivated += (_, _) => Hide();
+        Deactivated += (_, _) => { if (!_browsing) Hide(); };
         IsVisibleChanged += (_, _) => { if (!IsVisible) _hiddenAt = DateTime.UtcNow; };
         PreviewKeyDown += OnPreviewKeyDown;
     }
@@ -97,7 +118,7 @@ public partial class MainWindow : Window
 
     private void ShowPage(UIElement page)
     {
-        foreach (var p in new UIElement[] { ListPage, AddPage, RegionPage, SettingsPage })
+        foreach (var p in new UIElement[] { ListPage, AddPage, RegionPage, LaunchPage, SettingsPage })
             p.Visibility = p == page ? Visibility.Visible : Visibility.Collapsed;
     }
 
@@ -181,6 +202,98 @@ public partial class MainWindow : Window
 
     private void OpenRowPage(object sender, RoutedEventArgs e) =>
         Process.Start(new ProcessStartInfo($"{GachaListClient.BaseUrl}/{RowOf(sender).Game.Slug}") { UseShellExecute = true });
+
+    private void PlayRow(object sender, RoutedEventArgs e)
+    {
+        var game = RowOf(sender).Game;
+        if (File.Exists(game.LaunchPath))
+        {
+            Play(game, game.LaunchPath);
+            return;
+        }
+        var options = Launcher.Find(game.Name, game.Slug);
+        if (options.Count == 1)
+            Play(game, options[0].Path);
+        else
+            ShowLaunchOptions(game, options, play: true, options.Count == 0
+                ? "No shortcut with this name was found in the Start menu or on the desktop. Choose what to open."
+                : "There is more than one shortcut for this game. Pick the one to use from now on.");
+    }
+
+    private void EditLaunch(object sender, RoutedEventArgs e)
+    {
+        var game = RowOf(sender).Game;
+        ShowLaunchOptions(game, Launcher.Find(game.Name, game.Slug), play: false, "Pick what the Play button opens.");
+    }
+
+    private void Play(TrackedGame game, string path)
+    {
+        try
+        {
+            Launcher.Start(path);
+            Hide();
+        }
+        catch (Win32Exception e) when (e.NativeErrorCode == 1223)
+        {
+            // The user answered No to the Windows permission prompt.
+        }
+        catch (Exception e) when (e is Win32Exception or IOException)
+        {
+            Open();
+            ShowLaunchOptions(game, Launcher.Find(game.Name, game.Slug), play: true, $"Windows could not open it: {e.Message}");
+        }
+    }
+
+    private void ShowLaunchOptions(TrackedGame game, List<LaunchOption> options, bool play, string message)
+    {
+        _launching = game;
+        _playOncePicked = play;
+        LaunchTitle.Text = game.Name;
+        LaunchMessage.Text = message;
+        if (File.Exists(game.LaunchPath))
+        {
+            // Two shortcuts to the same thing are one choice, and the one in use is the one to show.
+            var current = new LaunchOption(game.LaunchPath, Launcher.DescribeTarget(game.LaunchPath));
+            options = [current, .. options.Where(o => !o.Target.Equals(current.Target, StringComparison.OrdinalIgnoreCase))];
+        }
+        LaunchOptions.ItemsSource = options
+            .Select(o => new LaunchChoice(o, o.Path == game.LaunchPath ? "current" : "")).ToList();
+        ShowPage(LaunchPage);
+    }
+
+    private void PickLaunch(object sender, RoutedEventArgs e) =>
+        UseLaunchPath(((LaunchChoice)((FrameworkElement)sender).DataContext).Option.Path);
+
+    private void BrowseLaunch(object sender, RoutedEventArgs e)
+    {
+        var dialog = new OpenFileDialog
+        {
+            Title = $"Choose what opens {_launching!.Name}",
+            Filter = "Shortcuts and programs|*.lnk;*.url;*.exe",
+            InitialDirectory = Environment.GetFolderPath(Environment.SpecialFolder.DesktopDirectory),
+            DereferenceLinks = false, // Keep the shortcut itself: its arguments say which game to start.
+        };
+        _browsing = true; // The dialog takes focus, which would otherwise hide this window.
+        try
+        {
+            if (dialog.ShowDialog(this) != true)
+                return;
+        }
+        finally
+        {
+            _browsing = false;
+            Activate();
+        }
+        UseLaunchPath(dialog.FileName);
+    }
+
+    private void UseLaunchPath(string path)
+    {
+        _checklist.SetLaunchPath(_launching!, path);
+        ShowPage(ListPage);
+        if (_playOncePicked)
+            Play(_launching!, path);
+    }
 
     private void OpenRowMenu(object sender, RoutedEventArgs e)
     {

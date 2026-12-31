@@ -137,6 +137,45 @@ public class SearchTests
     public void Empty_text_lists_everything() => Assert.Equal(Names, Checklist.Search(Names, ""));
 }
 
+public class LauncherTests
+{
+    [Fact]
+    public void Finds_each_way_to_start_the_game_once_and_no_other_game()
+    {
+        var root = Directory.CreateTempSubdirectory("gacha-test").FullName;
+        try
+        {
+            var menu = Directory.CreateDirectory(Path.Combine(root, "menu", "Steam")).Parent!.FullName;
+            var desktop = Directory.CreateDirectory(Path.Combine(root, "desktop", "Old")).Parent!.FullName;
+            var steam = Link(Path.Combine(menu, "Steam", "arknights.url"), "steam://rungameid/1");
+            Link(Path.Combine(desktop, "Arknights.url"), "steam://rungameid/1");
+            var other = Link(Path.Combine(menu, "Arknights.url"), "other://arknights");
+            var endfield = Link(Path.Combine(desktop, "Arknights Endfield.url"), "other://endfield");
+            Link(Path.Combine(desktop, "Old", "Arknights.url"), "other://not-directly-on-the-desktop");
+            var nikke = Link(Path.Combine(menu, "NIKKE.url"), "other://nikke");
+            File.WriteAllText(Path.Combine(menu, "Arknights.txt"), "");
+
+            Assert.Equal([other, steam], Find("Arknights", "arknights"));
+            Assert.Equal([endfield], Find("Arknights: Endfield", "arknights-endfield"));
+            Assert.Equal([nikke], Find("Goddess of Victory: NIKKE", "nikke"));
+            Assert.Empty(Find("Limbus Company", "limbus-company"));
+
+            IEnumerable<string> Find(string name, string slug) =>
+                Launcher.Find(name, slug, [(menu, true), (desktop, false), (Path.Combine(root, "missing"), true)]).Select(o => o.Path).Order();
+        }
+        finally
+        {
+            Directory.Delete(root, recursive: true);
+        }
+
+        static string Link(string path, string url)
+        {
+            File.WriteAllText(path, $"[InternetShortcut]\r\nURL={url}\r\n");
+            return path;
+        }
+    }
+}
+
 public class StoreTests
 {
     [Fact]
