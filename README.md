@@ -26,6 +26,13 @@ The site has no API, so the app reads the page. It suggests the first of these s
 Europe, NA/EU, West, Global. You can pick any other server, or type a time yourself.
 Times are read again once a day; if the site cannot be reached, the saved ones are used.
 
+Each release also has every game's times built in, so games can be added while the site is down. The release build fetches
+them, and falls back to the copy in `src/GachaChecklist/reset-times.json` if that fails. To update that copy:
+
+```powershell
+dotnet run --project tools\UpdateResetTimes -- src\GachaChecklist\reset-times.json
+```
+
 The list is stored in `%APPDATA%\GachaChecklist\data.json`.
 
 ## Build

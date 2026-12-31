@@ -21,6 +21,14 @@ jobs:
         with:
           dotnet-version: 10.0.x
 
+      # If the site cannot be read, the release goes ahead with the times saved in the repository.
+      - name: Fetch reset times
+        continue-on-error: true
+        timeout-minutes: 5
+        run: >
+          dotnet run --project tools/UpdateResetTimes -c Release -- src/GachaChecklist/reset-times.json
+          || echo "::warning::Could not fetch reset times, using the saved ones from the repository."
+
       - name: Test
         run: dotnet test tests/GachaChecklist.Tests -c Release
 

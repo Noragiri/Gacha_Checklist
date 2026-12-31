@@ -91,8 +91,11 @@ public sealed class Checklist
     public string Status { get; private set; }
 
     /// <summary>Games matching the text that are not on the list yet.</summary>
-    public IEnumerable<string> Search(string text) => Search(_store.Data.KnownNames, text)
+    public IEnumerable<string> Search(string text) => Search(KnownNames, text)
         .Where(name => _store.Data.Games.All(g => g.Name != name));
+
+    private IEnumerable<string> KnownNames =>
+        _store.Data.KnownNames.Count > 0 ? _store.Data.KnownNames : BundledTimes.Current.Games.Select(g => g.Name);
 
     /// <summary>Finds names ignoring case, accents, spaces and punctuation; names starting with the text come first.</summary>
     public static IEnumerable<string> Search(IEnumerable<string> names, string text)
@@ -106,7 +109,19 @@ public sealed class Checklist
             .Select(x => x.name);
     }
 
-    public Task<GameInfo?> LookUpAsync(string name, string? slug = null) => _client.FindGameAsync(name, slug);
+    /// <summary>Looks a game up on the site, or in the times built into the app when the site cannot be read.</summary>
+    public async Task<GameInfo?> LookUpAsync(string name, string? slug = null)
+    {
+        try
+        {
+            return await _client.FindGameAsync(name, slug);
+        }
+        catch (Exception e) when (IsSiteFailure(e) && BundledTimes.Current.Find(name, slug) is not null)
+        {
+            SetStatus($"Could not read gachalist.com, using its times from {BundledTimes.Current.Updated:d MMM yyyy}");
+            return BundledTimes.Current.Find(name, slug);
+        }
+    }
 
     /// <summary>Adds a game, or changes the time of one already on the list. A null region means a custom time.</summary>
     public async Task SetAsync(GameInfo info, string? region, TimeOnly resetUtc)

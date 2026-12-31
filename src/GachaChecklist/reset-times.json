@@ -1,0 +1,3052 @@
+{
+  "Updated": "2026-12-31",
+  "Games": [
+    {
+      "Slug": "aether-gazer",
+      "Name": "Aether Gazer",
+      "IconUrl": "https://static.gachalist.com/images/icons/aether-gazer.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "12:00:00"
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": "21:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "afk-arena",
+      "Name": "AFK Arena",
+      "IconUrl": "https://static.gachalist.com/images/icons/afk-arena.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "00:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "afk-journey",
+      "Name": "AFK Journey",
+      "IconUrl": "https://static.gachalist.com/images/icons/afk-journey.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "00:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "alchemy-stars",
+      "Name": "Alchemy Stars",
+      "IconUrl": "https://static.gachalist.com/images/icons/alchemy-stars.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "United States",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Japan",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "South Korea",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "China",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "South East Asia",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Latin America",
+          "Status": "eos",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "allfiring",
+      "Name": "AllFiring",
+      "IconUrl": "https://static.gachalist.com/images/icons/allfiring.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "11:00:00"
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "ananta",
+      "Name": "Ananta",
+      "IconUrl": "https://static.gachalist.com/images/icons/ananta.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "upcoming",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "anchor-panic",
+      "Name": "Anchor Panic",
+      "IconUrl": "https://static.gachalist.com/images/icons/anchor-panic.webp",
+      "Regions": [
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "South Korea",
+          "Status": "live",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "08:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "arknights",
+      "Name": "Arknights",
+      "IconUrl": "https://static.gachalist.com/images/icons/arknights.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "11:00:00"
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": "11:00:00"
+        },
+        {
+          "Name": "South Korea",
+          "Status": "live",
+          "DailyResetUtc": "11:00:00"
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": "11:00:00"
+        },
+        {
+          "Name": "Taiwan",
+          "Status": "live",
+          "DailyResetUtc": "11:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "arknights-endfield",
+      "Name": "Arknights: Endfield",
+      "IconUrl": "https://static.gachalist.com/images/icons/arknights-endfield.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "09:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "artery-gear-fusion",
+      "Name": "Artery Gear: Fusion",
+      "IconUrl": "https://static.gachalist.com/images/icons/artery-gear-fusion.webp",
+      "Regions": [
+        {
+          "Name": "America",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Europe",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Pacific",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Japan",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "South Korea",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "China",
+          "Status": "eos",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "ash-echoes",
+      "Name": "Ash Echoes",
+      "IconUrl": "https://static.gachalist.com/images/icons/ash-echoes.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "09:00:00"
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": "21:00:00"
+        },
+        {
+          "Name": "Taiwan",
+          "Status": "live",
+          "DailyResetUtc": "21:00:00"
+        },
+        {
+          "Name": "South East Asia",
+          "Status": "live",
+          "DailyResetUtc": "21:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "astra-knights-of-veda",
+      "Name": "ASTRA: Knights of Veda",
+      "IconUrl": "https://static.gachalist.com/images/icons/astra-knights-of-veda.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "eos",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "astrae-oratio",
+      "Name": "Astrae Oratio",
+      "IconUrl": "https://static.gachalist.com/images/icons/astrae-oratio.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "upcoming",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "atelier-resleriana",
+      "Name": "Atelier Resleriana",
+      "IconUrl": "https://static.gachalist.com/images/icons/atelier-resleriana.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Japan",
+          "Status": "eos",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "azur-lane",
+      "Name": "Azur Lane",
+      "IconUrl": "https://static.gachalist.com/images/icons/azur-lane.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "07:00:00"
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": "15:00:00"
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": "16:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "azur-promilia",
+      "Name": "Azur Promilia",
+      "IconUrl": "https://static.gachalist.com/images/icons/azur-promilia.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "upcoming",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Taiwan",
+          "Status": "live",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "South Korea",
+          "Status": "live",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "bang-dream-our-notes",
+      "Name": "BanG Dream! Our Notes",
+      "IconUrl": "https://static.gachalist.com/images/icons/bang-dream-our-notes.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "15:00:00"
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": "15:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "black-beacon",
+      "Name": "Black Beacon",
+      "IconUrl": "https://static.gachalist.com/images/icons/black-beacon.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "eos",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "blue-archive",
+      "Name": "Blue Archive",
+      "IconUrl": "https://static.gachalist.com/images/icons/blue-archive.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "19:00:00"
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": "19:00:00"
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "brave-frontier",
+      "Name": "Brave Frontier",
+      "IconUrl": "https://static.gachalist.com/images/icons/brave-frontier.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Japan",
+          "Status": "eos",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "brown-dust",
+      "Name": "Brown Dust",
+      "IconUrl": "https://static.gachalist.com/images/icons/brown-dust.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "eos",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "brown-dust-2",
+      "Name": "Brown Dust 2",
+      "IconUrl": "https://static.gachalist.com/images/icons/brown-dust-2.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "00:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "chaos-zero-nightmare",
+      "Name": "Chaos Zero Nightmare",
+      "IconUrl": "https://static.gachalist.com/images/icons/chaos-zero-nightmare.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "18:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "chasing-kaleidorider",
+      "Name": "Chasing Kaleidorider",
+      "IconUrl": "https://static.gachalist.com/images/icons/chasing-kaleidorider.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "upcoming",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "cookierun-kingdom",
+      "Name": "CookieRun: Kingdom",
+      "IconUrl": "https://static.gachalist.com/images/icons/cookierun-kingdom.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "15:00:00"
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": "15:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "counterside",
+      "Name": "CounterSide",
+      "IconUrl": "https://static.gachalist.com/images/icons/counterside.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "South Korea",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "South East Asia",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "China",
+          "Status": "eos",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "dengeki-bunko-crossing-void",
+      "Name": "Dengeki Bunko: Crossing Void",
+      "IconUrl": "https://static.gachalist.com/images/icons/dengeki-bunko-crossing-void.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Japan",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "South Korea",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "China",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Taiwan",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "South East Asia",
+          "Status": "eos",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "destiny-child",
+      "Name": "Destiny Child",
+      "IconUrl": "https://static.gachalist.com/images/icons/destiny-child.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Japan",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "South Korea",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "China",
+          "Status": "eos",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "destiny-child-assemble",
+      "Name": "DESTINY CHILD: ASSEMBLE",
+      "IconUrl": "https://static.gachalist.com/images/icons/destiny-child-assemble.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "upcoming",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "destiny-child-defense-war",
+      "Name": "Destiny Child: Defense War",
+      "IconUrl": "https://static.gachalist.com/images/icons/destiny-child-defense-war.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "eos",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "digimon-alysion",
+      "Name": "DIGIMON ALYSION",
+      "IconUrl": "https://static.gachalist.com/images/icons/digimon-alysion.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "05:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "digimon-up",
+      "Name": "Digimon UP",
+      "IconUrl": "https://static.gachalist.com/images/icons/digimon-up.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "06:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "dislyte",
+      "Name": "Dislyte",
+      "IconUrl": "https://static.gachalist.com/images/icons/dislyte.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "00:00:00"
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": "00:00:00"
+        },
+        {
+          "Name": "South Korea",
+          "Status": "live",
+          "DailyResetUtc": "00:00:00"
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": "00:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "dissidia-duellum-final-fantasy",
+      "Name": "Dissidia Duellum Final Fantasy",
+      "IconUrl": "https://static.gachalist.com/images/icons/dissidia-duellum-final-fantasy.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "dissidia-final-fantasy-opera-omnia",
+      "Name": "Dissidia Final Fantasy Opera Omnia",
+      "IconUrl": "https://static.gachalist.com/images/icons/dissidia-final-fantasy-opera-omnia.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Japan",
+          "Status": "eos",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "dragalia-lost",
+      "Name": "Dragalia Lost",
+      "IconUrl": "https://static.gachalist.com/images/icons/dragalia-lost.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "eos",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "dragon-ball-legends",
+      "Name": "DRAGON BALL LEGENDS",
+      "IconUrl": "https://static.gachalist.com/images/icons/dragon-ball-legends.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "06:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "dragon-ball-z-dokkan-battle",
+      "Name": "DRAGON BALL Z DOKKAN BATTLE",
+      "IconUrl": "https://static.gachalist.com/images/icons/dragon-ball-z-dokkan-battle.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "00:00:00"
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": "15:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "dragon-blaze",
+      "Name": "Dragon Blaze",
+      "IconUrl": "https://static.gachalist.com/images/icons/dragon-blaze.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Japan",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "South Korea",
+          "Status": "eos",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "dragon-traveler",
+      "Name": "Dragon Traveler",
+      "IconUrl": "https://static.gachalist.com/images/icons/dragon-traveler.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "11:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "duet-night-abyss",
+      "Name": "Duet Night Abyss",
+      "IconUrl": "https://static.gachalist.com/images/icons/duet-night-abyss.webp",
+      "Regions": []
+    },
+    {
+      "Slug": "echocalypse",
+      "Name": "Echocalypse",
+      "IconUrl": "https://static.gachalist.com/images/icons/echocalypse.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "South Korea",
+          "Status": "live",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "South East Asia",
+          "Status": "live",
+          "DailyResetUtc": "16:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "echoes-of-mana",
+      "Name": "Echoes of Mana",
+      "IconUrl": "https://static.gachalist.com/images/icons/echoes-of-mana.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "eos",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "elpis-fallen-star",
+      "Name": "Elpis: Fallen Star",
+      "IconUrl": "https://static.gachalist.com/images/icons/elpis-fallen-star.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "05:00:00"
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "enigma-of-sepia",
+      "Name": "Enigma of Sépia",
+      "IconUrl": "https://static.gachalist.com/images/icons/enigma-of-sepia.webp",
+      "Regions": [
+        {
+          "Name": "North America",
+          "Status": "live",
+          "DailyResetUtc": "07:00:00"
+        },
+        {
+          "Name": "Asia",
+          "Status": "live",
+          "DailyResetUtc": "16:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "ensemble-stars-music",
+      "Name": "Ensemble Stars Music",
+      "IconUrl": "https://static.gachalist.com/images/icons/ensemble-stars-music.webp",
+      "Regions": [
+        {
+          "Name": "English",
+          "Status": "live",
+          "DailyResetUtc": "05:00:00"
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": "15:00:00"
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": "16:00:00"
+        },
+        {
+          "Name": "South Korea",
+          "Status": "live",
+          "DailyResetUtc": "15:00:00"
+        },
+        {
+          "Name": "Taiwan",
+          "Status": "live",
+          "DailyResetUtc": "16:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "epic-seven",
+      "Name": "Epic Seven",
+      "IconUrl": "https://static.gachalist.com/images/icons/epic-seven.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "10:00:00"
+        },
+        {
+          "Name": "Europe",
+          "Status": "live",
+          "DailyResetUtc": "03:00:00"
+        },
+        {
+          "Name": "South Korea",
+          "Status": "live",
+          "DailyResetUtc": "18:00:00"
+        },
+        {
+          "Name": "Asia",
+          "Status": "live",
+          "DailyResetUtc": "18:00:00"
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": "16:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "ete-chronicle",
+      "Name": "E.T.E. Chronicle",
+      "IconUrl": "https://static.gachalist.com/images/icons/ete-chronicle.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "South East Asia",
+          "Status": "live",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "etheria-restart",
+      "Name": "Etheria: Restart",
+      "IconUrl": "https://static.gachalist.com/images/icons/etheria-restart.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "09:00:00"
+        },
+        {
+          "Name": "Europe",
+          "Status": "live",
+          "DailyResetUtc": "09:00:00"
+        },
+        {
+          "Name": "Asia",
+          "Status": "live",
+          "DailyResetUtc": "09:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "eversoul",
+      "Name": "Eversoul",
+      "IconUrl": "https://static.gachalist.com/images/icons/eversoul.webp",
+      "Regions": [
+        {
+          "Name": "NA/EU",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Asia",
+          "Status": "eos",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "exos-heroes",
+      "Name": "Exos Heroes",
+      "IconUrl": "https://static.gachalist.com/images/icons/exos-heroes.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Japan",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "South Korea",
+          "Status": "eos",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "fate-grand-order",
+      "Name": "Fate/Grand Order",
+      "IconUrl": "https://static.gachalist.com/images/icons/fate-grand-order.webp",
+      "Regions": [
+        {
+          "Name": "North America",
+          "Status": "live",
+          "DailyResetUtc": "00:00:00"
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": "15:00:00"
+        },
+        {
+          "Name": "South Korea",
+          "Status": "live",
+          "DailyResetUtc": "15:00:00"
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": "16:00:00"
+        },
+        {
+          "Name": "Taiwan",
+          "Status": "live",
+          "DailyResetUtc": "16:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "fellow-moon",
+      "Name": "Fellow Moon",
+      "IconUrl": "https://static.gachalist.com/images/icons/fellow-moon.webp",
+      "Regions": [
+        {
+          "Name": "Japan",
+          "Status": "upcoming",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "South Korea",
+          "Status": "upcoming",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "figure-fantasy",
+      "Name": "Figure Fantasy",
+      "IconUrl": "https://static.gachalist.com/images/icons/figure-fantasy.webp",
+      "Regions": [
+        {
+          "Name": "North America",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Europe",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Japan",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "South Korea",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "China",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Taiwan",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "South East Asia",
+          "Status": "eos",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "final-fantasy-brave-exvius",
+      "Name": "Final Fantasy Brave Exvius",
+      "IconUrl": "https://static.gachalist.com/images/icons/final-fantasy-brave-exvius.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Japan",
+          "Status": "eos",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "final-fantasy-brave-exvius-war-of-the-visions",
+      "Name": "War of the Visions: Final Fantasy Brave Exvius",
+      "IconUrl": "https://static.gachalist.com/images/icons/final-fantasy-brave-exvius-war-of-the-visions.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Japan",
+          "Status": "eos",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "final-fantasy-record-keeper",
+      "Name": "Final Fantasy Record Keeper",
+      "IconUrl": "https://static.gachalist.com/images/icons/final-fantasy-record-keeper.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": "15:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "final-fantasy-vii-ever-crisis",
+      "Name": "Final Fantasy VII Ever Crisis",
+      "IconUrl": "https://static.gachalist.com/images/icons/final-fantasy-vii-ever-crisis.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "fire-emblem-heroes",
+      "Name": "Fire Emblem Heroes",
+      "IconUrl": "https://static.gachalist.com/images/icons/fire-emblem-heroes.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "07:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "genshin-impact",
+      "Name": "Genshin Impact",
+      "IconUrl": "https://static.gachalist.com/images/icons/genshin-impact.webp",
+      "Regions": [
+        {
+          "Name": "America",
+          "Status": "live",
+          "DailyResetUtc": "09:00:00"
+        },
+        {
+          "Name": "Europe",
+          "Status": "live",
+          "DailyResetUtc": "03:00:00"
+        },
+        {
+          "Name": "Asia",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        },
+        {
+          "Name": "HTM",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "girls-frontline",
+      "Name": "Girls' Frontline",
+      "IconUrl": "https://static.gachalist.com/images/icons/girls-frontline.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "08:00:00"
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": "15:00:00"
+        },
+        {
+          "Name": "South Korea",
+          "Status": "live",
+          "DailyResetUtc": "15:00:00"
+        },
+        {
+          "Name": "China",
+          "Status": "eos",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "girls-frontline-2-exilium",
+      "Name": "Girls' Frontline 2: Exilium",
+      "IconUrl": "https://static.gachalist.com/images/icons/girls-frontline-2-exilium.webp",
+      "Regions": [
+        {
+          "Name": "Darkwinter Global",
+          "Status": "live",
+          "DailyResetUtc": "09:00:00"
+        },
+        {
+          "Name": "Darkwinter China",
+          "Status": "live",
+          "DailyResetUtc": "21:00:00"
+        },
+        {
+          "Name": "Haoplay Global",
+          "Status": "live",
+          "DailyResetUtc": "05:00:00"
+        },
+        {
+          "Name": "Haoplay Japan",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        },
+        {
+          "Name": "Haoplay South Korea",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        },
+        {
+          "Name": "Haoplay Asia",
+          "Status": "live",
+          "DailyResetUtc": "21:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "granblue-fantasy",
+      "Name": "Granblue Fantasy",
+      "IconUrl": "https://static.gachalist.com/images/icons/granblue-fantasy.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "grandchase",
+      "Name": "GrandChase",
+      "IconUrl": "https://static.gachalist.com/images/icons/grandchase.webp",
+      "Regions": [
+        {
+          "Name": "West",
+          "Status": "live",
+          "DailyResetUtc": "05:00:00"
+        },
+        {
+          "Name": "Asia",
+          "Status": "live",
+          "DailyResetUtc": "15:00:00"
+        },
+        {
+          "Name": "South Korea",
+          "Status": "live",
+          "DailyResetUtc": "15:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "guardian-tales",
+      "Name": "Guardian Tales",
+      "IconUrl": "https://static.gachalist.com/images/icons/guardian-tales.webp",
+      "Regions": [
+        {
+          "Name": "North America",
+          "Status": "live",
+          "DailyResetUtc": "08:00:00"
+        },
+        {
+          "Name": "Europe",
+          "Status": "live",
+          "DailyResetUtc": "00:00:00"
+        },
+        {
+          "Name": "Asia",
+          "Status": "live",
+          "DailyResetUtc": "16:00:00"
+        },
+        {
+          "Name": "Latin America",
+          "Status": "live",
+          "DailyResetUtc": "03:00:00"
+        },
+        {
+          "Name": "Oceania",
+          "Status": "live",
+          "DailyResetUtc": "14:00:00"
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": "16:00:00"
+        },
+        {
+          "Name": "South Korea",
+          "Status": "live",
+          "DailyResetUtc": "16:00:00"
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": "16:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "gui-long-chao",
+      "Name": "Gui Long Chao",
+      "IconUrl": "https://static.gachalist.com/images/icons/gui-long-chao.webp",
+      "Regions": [
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "haze-reverb",
+      "Name": "Haze Reverb",
+      "IconUrl": "https://static.gachalist.com/images/icons/haze-reverb.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "12:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "heaven-burns-red",
+      "Name": "Heaven Burns Red",
+      "IconUrl": "https://static.gachalist.com/images/icons/heaven-burns-red.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "07:00:00"
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": "19:00:00"
+        },
+        {
+          "Name": "South Korea",
+          "Status": "live",
+          "DailyResetUtc": "19:00:00"
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        },
+        {
+          "Name": "Taiwan",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "hero-cantare",
+      "Name": "Hero Cantare",
+      "IconUrl": "https://static.gachalist.com/images/icons/hero-cantare.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Japan",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "South Korea",
+          "Status": "eos",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "higan-eruthyll",
+      "Name": "Higan: Eruthyll",
+      "IconUrl": "https://static.gachalist.com/images/icons/higan-eruthyll.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "13:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "hololive-dreams",
+      "Name": "hololive Dreams",
+      "IconUrl": "https://static.gachalist.com/images/icons/hololive-dreams.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "honkai-impact-3rd",
+      "Name": "Honkai Impact 3rd",
+      "IconUrl": "https://static.gachalist.com/images/icons/honkai-impact-3rd.webp",
+      "Regions": [
+        {
+          "Name": "America",
+          "Status": "live",
+          "DailyResetUtc": "09:00:00"
+        },
+        {
+          "Name": "Europe",
+          "Status": "live",
+          "DailyResetUtc": "03:00:00"
+        },
+        {
+          "Name": "Asia",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "honkai-nexus-anima",
+      "Name": "Honkai: Nexus Anima",
+      "IconUrl": "https://static.gachalist.com/images/icons/honkai-nexus-anima.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "upcoming",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "honkai-star-rail",
+      "Name": "Honkai: Star Rail",
+      "IconUrl": "https://static.gachalist.com/images/icons/honkai-star-rail.webp",
+      "Regions": [
+        {
+          "Name": "America",
+          "Status": "live",
+          "DailyResetUtc": "09:00:00"
+        },
+        {
+          "Name": "Europe",
+          "Status": "live",
+          "DailyResetUtc": "03:00:00"
+        },
+        {
+          "Name": "Asia",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "horizon-walker",
+      "Name": "Horizon Walker",
+      "IconUrl": "https://static.gachalist.com/images/icons/horizon-walker.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "01:00:00"
+        },
+        {
+          "Name": "South Korea",
+          "Status": "live",
+          "DailyResetUtc": "01:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "illusion-connect-re",
+      "Name": "Illusion Connect: Re",
+      "IconUrl": "https://static.gachalist.com/images/icons/illusion-connect-re.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "08:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "infinity-nikki",
+      "Name": "Infinity Nikki",
+      "IconUrl": "https://static.gachalist.com/images/icons/infinity-nikki.webp",
+      "Regions": [
+        {
+          "Name": "America",
+          "Status": "live",
+          "DailyResetUtc": "11:00:00"
+        },
+        {
+          "Name": "Europe",
+          "Status": "live",
+          "DailyResetUtc": "02:00:00"
+        },
+        {
+          "Name": "Asia",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        },
+        {
+          "Name": "HTM",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "iron-saga",
+      "Name": "Iron Saga",
+      "IconUrl": "https://static.gachalist.com/images/icons/iron-saga.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "08:00:00"
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "jojos-bizarre-adventure-golden-spirit",
+      "Name": "JoJo's Bizarre Adventure: Golden Spirit",
+      "IconUrl": "https://static.gachalist.com/images/icons/jojos-bizarre-adventure-golden-spirit.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "04:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "kings-raid",
+      "Name": "King's Raid",
+      "IconUrl": "https://static.gachalist.com/images/icons/kings-raid.webp",
+      "Regions": [
+        {
+          "Name": "West",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "East",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Japan",
+          "Status": "eos",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "konosuba-fantastic-days",
+      "Name": "KonoSuba: Fantastic Days",
+      "IconUrl": "https://static.gachalist.com/images/icons/konosuba-fantastic-days.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Japan",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Taiwan",
+          "Status": "eos",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "langrisser",
+      "Name": "Langrisser",
+      "IconUrl": "https://static.gachalist.com/images/icons/langrisser.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "05:00:00"
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": "15:00:00"
+        },
+        {
+          "Name": "South Korea",
+          "Status": "live",
+          "DailyResetUtc": "15:00:00"
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": "16:00:00"
+        },
+        {
+          "Name": "Taiwan",
+          "Status": "live",
+          "DailyResetUtc": "16:00:00"
+        },
+        {
+          "Name": "South East Asia",
+          "Status": "live",
+          "DailyResetUtc": "16:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "last-cloudia",
+      "Name": "Last Cloudia",
+      "IconUrl": "https://static.gachalist.com/images/icons/last-cloudia.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "19:00:00"
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": "19:00:00"
+        },
+        {
+          "Name": "South Korea",
+          "Status": "live",
+          "DailyResetUtc": "19:00:00"
+        },
+        {
+          "Name": "Taiwan",
+          "Status": "live",
+          "DailyResetUtc": "19:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "last-origin",
+      "Name": "Last Origin",
+      "IconUrl": "https://static.gachalist.com/images/icons/last-origin.webp",
+      "Regions": [
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": "19:00:00"
+        },
+        {
+          "Name": "South Korea",
+          "Status": "live",
+          "DailyResetUtc": "19:00:00"
+        },
+        {
+          "Name": "Taiwan",
+          "Status": "live",
+          "DailyResetUtc": "19:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "limbus-company",
+      "Name": "Limbus Company",
+      "IconUrl": "https://static.gachalist.com/images/icons/limbus-company.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "21:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "lord-of-heroes",
+      "Name": "Lord of Heroes",
+      "IconUrl": "https://static.gachalist.com/images/icons/lord-of-heroes.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "eos",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "lost-sword",
+      "Name": "Lost Sword",
+      "IconUrl": "https://static.gachalist.com/images/icons/lost-sword.webp",
+      "Regions": [
+        {
+          "Name": "South Korea",
+          "Status": "live",
+          "DailyResetUtc": "15:00:00"
+        },
+        {
+          "Name": "NA/EU",
+          "Status": "live",
+          "DailyResetUtc": "15:00:00"
+        },
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "15:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "love-and-deepspace",
+      "Name": "Love and Deepspace",
+      "IconUrl": "https://static.gachalist.com/images/icons/love-and-deepspace.webp",
+      "Regions": [
+        {
+          "Name": "North America",
+          "Status": "live",
+          "DailyResetUtc": "12:00:00"
+        },
+        {
+          "Name": "Europe",
+          "Status": "live",
+          "DailyResetUtc": "03:00:00"
+        },
+        {
+          "Name": "Asia",
+          "Status": "live",
+          "DailyResetUtc": "21:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "madoka-magica-magia-exedra",
+      "Name": "Madoka Magica: Magia Exedra",
+      "IconUrl": "https://static.gachalist.com/images/icons/madoka-magica-magia-exedra.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "19:00:00"
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": "19:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "mecharashi",
+      "Name": "Mecharashi",
+      "IconUrl": "https://static.gachalist.com/images/icons/mecharashi.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "07:00:00"
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "South Korea",
+          "Status": "live",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Taiwan",
+          "Status": "live",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "mementomori",
+      "Name": "MementoMori",
+      "IconUrl": "https://static.gachalist.com/images/icons/mementomori.webp",
+      "Regions": [
+        {
+          "Name": "United States",
+          "Status": "live",
+          "DailyResetUtc": "11:00:00"
+        },
+        {
+          "Name": "Europe",
+          "Status": "live",
+          "DailyResetUtc": "03:00:00"
+        },
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "03:00:00"
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": "19:00:00"
+        },
+        {
+          "Name": "South Korea",
+          "Status": "live",
+          "DailyResetUtc": "19:00:00"
+        },
+        {
+          "Name": "Asia",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "mobile-legends-adventure",
+      "Name": "Mobile Legends: Adventure",
+      "IconUrl": "https://static.gachalist.com/images/icons/mobile-legends-adventure.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "08:00:00"
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": "15:00:00"
+        },
+        {
+          "Name": "South Korea",
+          "Status": "live",
+          "DailyResetUtc": "15:00:00"
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": "16:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "mongil-star-dive",
+      "Name": "Mongil: Star Dive",
+      "IconUrl": "https://static.gachalist.com/images/icons/mongil-star-dive.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "00:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "monster-hunter-outlanders",
+      "Name": "Monster Hunter Outlanders",
+      "IconUrl": "https://static.gachalist.com/images/icons/monster-hunter-outlanders.webp",
+      "Regions": [
+        {
+          "Name": "North America",
+          "Status": "live",
+          "DailyResetUtc": "09:00:00"
+        },
+        {
+          "Name": "Europe",
+          "Status": "live",
+          "DailyResetUtc": "05:00:00"
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": "21:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "morimens",
+      "Name": "Morimens",
+      "IconUrl": "https://static.gachalist.com/images/icons/morimens.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "01:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "neural-cloud",
+      "Name": "Neural Cloud",
+      "IconUrl": "https://static.gachalist.com/images/icons/neural-cloud.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "05:00:00"
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        },
+        {
+          "Name": "South Korea",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": "21:00:00"
+        },
+        {
+          "Name": "Taiwan",
+          "Status": "live",
+          "DailyResetUtc": "21:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "neverness-to-everness",
+      "Name": "Neverness to Everness",
+      "IconUrl": "https://static.gachalist.com/images/icons/neverness-to-everness.webp",
+      "Regions": [
+        {
+          "Name": "America",
+          "Status": "live",
+          "DailyResetUtc": "09:00:00"
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": "21:00:00"
+        },
+        {
+          "Name": "Europe",
+          "Status": "live",
+          "DailyResetUtc": "03:00:00"
+        },
+        {
+          "Name": "Asia",
+          "Status": "live",
+          "DailyResetUtc": "21:00:00"
+        },
+        {
+          "Name": "South East Asia",
+          "Status": "live",
+          "DailyResetUtc": "21:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "nier-reincarnation",
+      "Name": "NieR Re[in]carnation",
+      "IconUrl": "https://static.gachalist.com/images/icons/nier-reincarnation.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Japan",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "South East Asia",
+          "Status": "eos",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "nikke",
+      "Name": "Goddess of Victory: NIKKE",
+      "IconUrl": "https://static.gachalist.com/images/icons/nikke.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        },
+        {
+          "Name": "North America",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        },
+        {
+          "Name": "South Korea",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        },
+        {
+          "Name": "South East Asia",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "octopath-traveler-champions-of-the-continent",
+      "Name": "Octopath Traveler: Champions of the Continent",
+      "IconUrl": "https://static.gachalist.com/images/icons/octopath-traveler-champions-of-the-continent.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": "19:00:00"
+        },
+        {
+          "Name": "South Korea",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        },
+        {
+          "Name": "Taiwan",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        },
+        {
+          "Name": "South East Asia",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "one-piece-treasure-cruise",
+      "Name": "One Piece Treasure Cruise",
+      "IconUrl": "https://static.gachalist.com/images/icons/one-piece-treasure-cruise.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "12:00:00"
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": "15:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "onmyoji",
+      "Name": "Onmyoji",
+      "IconUrl": "https://static.gachalist.com/images/icons/onmyoji.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "05:00:00"
+        },
+        {
+          "Name": "South Korea",
+          "Status": "live",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Taiwan",
+          "Status": "live",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Asia",
+          "Status": "live",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "otherworld-mercenary-corps",
+      "Name": "Otherworld Mercenary Corps",
+      "IconUrl": "https://static.gachalist.com/images/icons/otherworld-mercenary-corps.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "21:00:00"
+        },
+        {
+          "Name": "South Korea",
+          "Status": "live",
+          "DailyResetUtc": "21:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "outerplane",
+      "Name": "Outerplane",
+      "IconUrl": "https://static.gachalist.com/images/icons/outerplane.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "00:00:00"
+        },
+        {
+          "Name": "South Korea",
+          "Status": "live",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "South East Asia",
+          "Status": "live",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "path-to-nowhere",
+      "Name": "Path to Nowhere",
+      "IconUrl": "https://static.gachalist.com/images/icons/path-to-nowhere.webp",
+      "Regions": [
+        {
+          "Name": "America",
+          "Status": "live",
+          "DailyResetUtc": "12:00:00"
+        },
+        {
+          "Name": "Europe",
+          "Status": "live",
+          "DailyResetUtc": "03:00:00"
+        },
+        {
+          "Name": "Asia Pacific",
+          "Status": "live",
+          "DailyResetUtc": "22:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "persona-5-the-phantom-x",
+      "Name": "Persona 5: The Phantom X",
+      "IconUrl": "https://static.gachalist.com/images/icons/persona-5-the-phantom-x.webp",
+      "Regions": [
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        },
+        {
+          "Name": "South Korea",
+          "Status": "live",
+          "DailyResetUtc": "00:00:00"
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        },
+        {
+          "Name": "Taiwan",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        },
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "pokemon-tcg-pocket",
+      "Name": "Pokémon TCG Pocket",
+      "IconUrl": "https://static.gachalist.com/images/icons/pokemon-tcg-pocket.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "06:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "princess-connect-re-dive",
+      "Name": "Princess Connect! Re:Dive",
+      "IconUrl": "https://static.gachalist.com/images/icons/princess-connect-re-dive.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        },
+        {
+          "Name": "South Korea",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": "21:00:00"
+        },
+        {
+          "Name": "Taiwan",
+          "Status": "live",
+          "DailyResetUtc": "21:00:00"
+        },
+        {
+          "Name": "Thailand",
+          "Status": "eos",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "project-sekai-colorful-stage",
+      "Name": "Project Sekai Colorful Stage! Feat. Hatsune Miku",
+      "IconUrl": "https://static.gachalist.com/images/icons/project-sekai-colorful-stage.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "11:00:00"
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": "19:00:00"
+        },
+        {
+          "Name": "South Korea",
+          "Status": "live",
+          "DailyResetUtc": "19:00:00"
+        },
+        {
+          "Name": "Taiwan",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "punishing-gray-raven",
+      "Name": "Punishing: Gray Raven",
+      "IconUrl": "https://static.gachalist.com/images/icons/punishing-gray-raven.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "07:00:00"
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": "19:00:00"
+        },
+        {
+          "Name": "South Korea",
+          "Status": "live",
+          "DailyResetUtc": "19:00:00"
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        },
+        {
+          "Name": "Taiwan",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "racing-master",
+      "Name": "Racing Master",
+      "IconUrl": "https://static.gachalist.com/images/icons/racing-master.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "12:00:00"
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "South Korea",
+          "Status": "live",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Taiwan",
+          "Status": "live",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "South East Asia",
+          "Status": "live",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "rememento-white-shadow",
+      "Name": "Rememento - White Shadow",
+      "IconUrl": "https://static.gachalist.com/images/icons/rememento-white-shadow.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "South Korea",
+          "Status": "eos",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "resonance-solstice",
+      "Name": "Resonance Solstice",
+      "IconUrl": "https://static.gachalist.com/images/icons/resonance-solstice.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "05:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "reverse-1999",
+      "Name": "Reverse: 1999",
+      "IconUrl": "https://static.gachalist.com/images/icons/reverse-1999.webp",
+      "Regions": [
+        {
+          "Name": "Taiwan",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        },
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "10:00:00"
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        },
+        {
+          "Name": "South Korea",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": "21:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "revue-starlight-re-live",
+      "Name": "Revue Starlight Re LIVE",
+      "IconUrl": "https://static.gachalist.com/images/icons/revue-starlight-re-live.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Japan",
+          "Status": "eos",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "romancing-saga-re-universe",
+      "Name": "Romancing SaGa Re;univerSe",
+      "IconUrl": "https://static.gachalist.com/images/icons/romancing-saga-re-universe.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": "19:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "sdorica",
+      "Name": "Sdorica",
+      "IconUrl": "https://static.gachalist.com/images/icons/sdorica.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "21:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "shin-megami-tensei-liberation-dx2",
+      "Name": "Shin Megami Tensei Liberation D×２",
+      "IconUrl": "https://static.gachalist.com/images/icons/shin-megami-tensei-liberation-dx2.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "15:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "shinobi-master-senran-kagura-new-link",
+      "Name": "Shinobi Master Senran Kagura: NEW LINK",
+      "IconUrl": "https://static.gachalist.com/images/icons/shinobi-master-senran-kagura-new-link.webp",
+      "Regions": [
+        {
+          "Name": "Japan",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "South Korea",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "China",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Taiwan",
+          "Status": "eos",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "silver-and-blood",
+      "Name": "Silver and Blood",
+      "IconUrl": "https://static.gachalist.com/images/icons/silver-and-blood.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "12:00:00"
+        },
+        {
+          "Name": "United States",
+          "Status": "live",
+          "DailyResetUtc": "12:00:00"
+        },
+        {
+          "Name": "Asia Pacific",
+          "Status": "live",
+          "DailyResetUtc": "18:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "silver-palace",
+      "Name": "Silver Palace",
+      "IconUrl": "https://static.gachalist.com/images/icons/silver-palace.webp",
+      "Regions": [
+        {
+          "Name": "America",
+          "Status": "live",
+          "DailyResetUtc": "09:00:00"
+        },
+        {
+          "Name": "Asia",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        },
+        {
+          "Name": "Europe",
+          "Status": "live",
+          "DailyResetUtc": "02:00:00"
+        },
+        {
+          "Name": "HTM",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "sinoalice",
+      "Name": "SINoALICE",
+      "IconUrl": "https://static.gachalist.com/images/icons/sinoalice.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Japan",
+          "Status": "eos",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "snowbreak",
+      "Name": "Snowbreak",
+      "IconUrl": "https://static.gachalist.com/images/icons/snowbreak.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "star-sailors",
+      "Name": "Star Sailors",
+      "IconUrl": "https://static.gachalist.com/images/icons/star-sailors.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "19:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "star-savior",
+      "Name": "Star Savior",
+      "IconUrl": "https://static.gachalist.com/images/icons/star-savior.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "19:00:00"
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": "19:00:00"
+        },
+        {
+          "Name": "South Korea",
+          "Status": "live",
+          "DailyResetUtc": "19:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "stella-sora",
+      "Name": "Stella Sora",
+      "IconUrl": "https://static.gachalist.com/images/icons/stella-sora.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "summoners-war",
+      "Name": "Summoners War",
+      "IconUrl": "https://static.gachalist.com/images/icons/summoners-war.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "07:00:00"
+        },
+        {
+          "Name": "Europe",
+          "Status": "live",
+          "DailyResetUtc": "22:00:00"
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": "15:00:00"
+        },
+        {
+          "Name": "South Korea",
+          "Status": "live",
+          "DailyResetUtc": "15:00:00"
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": "16:00:00"
+        },
+        {
+          "Name": "Asia",
+          "Status": "live",
+          "DailyResetUtc": "16:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "sword-master-story",
+      "Name": "Sword Master Story",
+      "IconUrl": "https://static.gachalist.com/images/icons/sword-master-story.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "15:00:00"
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": "15:00:00"
+        },
+        {
+          "Name": "South Korea",
+          "Status": "live",
+          "DailyResetUtc": "15:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "sword-of-convallaria",
+      "Name": "Sword of Convallaria",
+      "IconUrl": "https://static.gachalist.com/images/icons/sword-of-convallaria.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "04:00:00"
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": "15:00:00"
+        },
+        {
+          "Name": "South Korea",
+          "Status": "live",
+          "DailyResetUtc": "15:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "sword-x-staff",
+      "Name": "Sword x Staff",
+      "IconUrl": "https://static.gachalist.com/images/icons/sword-x-staff.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "13:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "tears-of-themis",
+      "Name": "Tears of Themis",
+      "IconUrl": "https://static.gachalist.com/images/icons/tears-of-themis.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "15:00:00"
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        },
+        {
+          "Name": "Taiwan",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "the-king-of-fighters-allstar",
+      "Name": "The King of Fighters ALLSTAR",
+      "IconUrl": "https://static.gachalist.com/images/icons/the-king-of-fighters-allstar.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Japan",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "South Korea",
+          "Status": "eos",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "the-seven-deadly-sins-grand-cross",
+      "Name": "The Seven Deadly Sins: Grand Cross",
+      "IconUrl": "https://static.gachalist.com/images/icons/the-seven-deadly-sins-grand-cross.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "07:00:00"
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": "15:00:00"
+        },
+        {
+          "Name": "South Korea",
+          "Status": "live",
+          "DailyResetUtc": "15:00:00"
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": "16:00:00"
+        },
+        {
+          "Name": "Asia",
+          "Status": "live",
+          "DailyResetUtc": "15:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "the-seven-deadly-sins-origin",
+      "Name": "The Seven Deadly Sins: Origin",
+      "IconUrl": "https://static.gachalist.com/images/icons/the-seven-deadly-sins-origin.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "07:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "touhou-lostword",
+      "Name": "Touhou LostWord",
+      "IconUrl": "https://static.gachalist.com/images/icons/touhou-lostword.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "00:00:00"
+        },
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": "15:00:00"
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": "16:00:00"
+        },
+        {
+          "Name": "Taiwan",
+          "Status": "eos",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "tower-of-fantasy",
+      "Name": "Tower of Fantasy",
+      "IconUrl": "https://static.gachalist.com/images/icons/tower-of-fantasy.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "10:00:00"
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "tribe-nine",
+      "Name": "TRIBE NINE",
+      "IconUrl": "https://static.gachalist.com/images/icons/tribe-nine.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "eos",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "trickcal",
+      "Name": "Trickcal: Chibi Go",
+      "IconUrl": "https://static.gachalist.com/images/icons/trickcal.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        },
+        {
+          "Name": "South Korea",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "umamusume-pretty-derby",
+      "Name": "Umamusume: Pretty Derby",
+      "IconUrl": "https://static.gachalist.com/images/icons/umamusume-pretty-derby.webp",
+      "Regions": [
+        {
+          "Name": "Japan",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        },
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "15:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "where-winds-meet",
+      "Name": "Where Winds Meet",
+      "IconUrl": "https://static.gachalist.com/images/icons/where-winds-meet.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "21:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "wizardry-variants-daphne",
+      "Name": "Wizardry Variants Daphne",
+      "IconUrl": "https://static.gachalist.com/images/icons/wizardry-variants-daphne.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "live",
+          "DailyResetUtc": "15:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "world-flipper",
+      "Name": "World Flipper",
+      "IconUrl": "https://static.gachalist.com/images/icons/world-flipper.webp",
+      "Regions": [
+        {
+          "Name": "Global",
+          "Status": "eos",
+          "DailyResetUtc": null
+        },
+        {
+          "Name": "Japan",
+          "Status": "eos",
+          "DailyResetUtc": null
+        }
+      ]
+    },
+    {
+      "Slug": "wuthering-waves",
+      "Name": "Wuthering Waves",
+      "IconUrl": "https://static.gachalist.com/images/icons/wuthering-waves.webp",
+      "Regions": [
+        {
+          "Name": "America",
+          "Status": "live",
+          "DailyResetUtc": "09:00:00"
+        },
+        {
+          "Name": "Europe",
+          "Status": "live",
+          "DailyResetUtc": "03:00:00"
+        },
+        {
+          "Name": "Asia",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        },
+        {
+          "Name": "HTM",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        },
+        {
+          "Name": "South East Asia",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        },
+        {
+          "Name": "China",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        }
+      ]
+    },
+    {
+      "Slug": "zenless-zone-zero",
+      "Name": "Zenless Zone Zero",
+      "IconUrl": "https://static.gachalist.com/images/icons/zenless-zone-zero.webp",
+      "Regions": [
+        {
+          "Name": "America",
+          "Status": "live",
+          "DailyResetUtc": "09:00:00"
+        },
+        {
+          "Name": "Europe",
+          "Status": "live",
+          "DailyResetUtc": "03:00:00"
+        },
+        {
+          "Name": "Asia",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        },
+        {
+          "Name": "HTM",
+          "Status": "live",
+          "DailyResetUtc": "20:00:00"
+        }
+      ]
+    }
+  ]
+}

@@ -1,4 +1,6 @@
 using System.IO;
+using System.Net;
+using System.Net.Http;
 
 namespace GachaChecklist.Tests;
 
@@ -172,6 +174,69 @@ public class LauncherTests
         {
             File.WriteAllText(path, $"[InternetShortcut]\r\nURL={url}\r\n");
             return path;
+        }
+    }
+}
+
+public class BundledTimesTests
+{
+    private sealed class Site(Func<HttpResponseMessage> respond) : HttpMessageHandler
+    {
+        protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancel) => Task.FromResult(respond());
+    }
+
+    [Fact]
+    public void Has_many_games_with_times()
+    {
+        Assert.True(BundledTimes.Current.Games.Count > 100);
+        Assert.NotNull(BundledTimes.Current.Find("Genshin Impact", null)?.FindEuRegion());
+    }
+
+    [Fact]
+    public async Task Are_used_when_the_site_is_down_or_unreadable()
+    {
+        Func<HttpResponseMessage>[] failures =
+        [
+            () => throw new HttpRequestException("offline"),
+            () => new HttpResponseMessage(HttpStatusCode.InternalServerError),
+            () => new HttpResponseMessage { Content = new StringContent("<html>a new layout</html>") },
+        ];
+        var folder = Directory.CreateTempSubdirectory("gacha-test").FullName;
+        try
+        {
+            foreach (var failure in failures)
+            {
+                var checklist = new Checklist(new Store(folder), new GachaListClient(new Site(failure)));
+
+                Assert.Contains("Genshin Impact", checklist.Search("genshin"));
+                Assert.Equal("Genshin Impact", (await checklist.LookUpAsync("Genshin Impact"))?.Name);
+                Assert.Contains("Could not read gachalist.com", checklist.Status);
+                await Assert.ThrowsAnyAsync<Exception>(() => checklist.LookUpAsync("Not a game"));
+            }
+        }
+        finally
+        {
+            Directory.Delete(folder, recursive: true);
+        }
+    }
+
+    [Fact]
+    public async Task Are_not_used_when_the_site_works()
+    {
+        var folder = Directory.CreateTempSubdirectory("gacha-test").FullName;
+        try
+        {
+            var page = File.ReadAllText(Path.Combine(AppContext.BaseDirectory, "Fixtures", "genshin.html"));
+            var site = new Site(() => new HttpResponseMessage { Content = new StringContent(page) });
+            var checklist = new Checklist(new Store(folder), new GachaListClient(site));
+
+            Assert.NotNull(await checklist.LookUpAsync("Genshin Impact"));
+            Assert.Null(await checklist.LookUpAsync("King's Raid")); // Listed by name only: the site's answer counts.
+            Assert.Equal("", checklist.Status);
+        }
+        finally
+        {
+            Directory.Delete(folder, recursive: true);
         }
     }
 }

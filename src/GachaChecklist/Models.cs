@@ -1,8 +1,11 @@
+using System.Text.Json.Serialization;
+
 namespace GachaChecklist;
 
 /// <summary>One server region of a game as listed on gachalist.com.</summary>
 public sealed record RegionInfo(string Name, string Status, TimeOnly? DailyResetUtc)
 {
+    [JsonIgnore]
     public bool IsUsable => DailyResetUtc is not null && Status != "eos";
 }
 

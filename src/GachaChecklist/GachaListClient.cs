@@ -11,9 +11,13 @@ public sealed partial class GachaListClient
 {
     public const string BaseUrl = "https://gachalist.com";
 
-    private readonly HttpClient _http = new() { Timeout = TimeSpan.FromSeconds(20) };
+    private readonly HttpClient _http;
 
-    public GachaListClient() => _http.DefaultRequestHeaders.UserAgent.ParseAdd("GachaChecklist/1.0");
+    public GachaListClient(HttpMessageHandler? handler = null)
+    {
+        _http = new HttpClient(handler ?? new HttpClientHandler()) { Timeout = TimeSpan.FromSeconds(20) };
+        _http.DefaultRequestHeaders.UserAgent.ParseAdd("GachaChecklist/1.0");
+    }
 
     public async Task<List<string>> GetNamesAsync()
     {

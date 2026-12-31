@@ -14,6 +14,10 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <EmbeddedResource Include="reset-times.json" LogicalName="reset-times.json" />
+  </ItemGroup>
+
+  <ItemGroup>
     <!-- WinForms is only used for the tray icon; keep its names from clashing with WPF's. -->
     <Using Remove="System.Windows.Forms" />
     <Using Remove="System.Drawing" />
