@@ -6,7 +6,7 @@ A Windows tray app for ticking off gacha dailies. Each game unticks itself at it
 ## Download
 
 Get `GachaChecklist.exe` from the [latest release](https://github.com/Noragiri/Gacha_Checklist/releases/latest).
-It needs 64-bit Windows and the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0).
+It needs 64-bit Windows; .NET is bundled, so there is nothing else to install.
 
 ## Use
 
@@ -31,7 +31,7 @@ Needs the .NET 10 SDK. Exit the running app first, or its exe cannot be replaced
 
 ```powershell
 dotnet test tests\GachaChecklist.Tests
-dotnet publish src\GachaChecklist -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true -p:DebugType=none -o publish
+dotnet publish src\GachaChecklist -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:EnableCompressionInSingleFile=true -p:DebugType=none -o publish
 ```
 
 To try a build without touching your real list or the Windows startup entry, set `GACHA_CHECKLIST_DATA` to another folder.
