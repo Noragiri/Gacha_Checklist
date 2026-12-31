@@ -3,6 +3,11 @@
 A Windows tray app for ticking off gacha dailies. Each game unticks itself at its server's daily reset, read from
 [gachalist.com/daily-resets](https://gachalist.com/daily-resets).
 
+## Download
+
+Get `GachaChecklist.exe` from the [latest release](https://github.com/Noragiri/Gacha_Checklist/releases/latest).
+It needs 64-bit Windows and the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0).
+
 ## Use
 
 - The tray icon shows how many dailies are left, or a green tick when all are done. Click it to open the list.
@@ -30,3 +35,12 @@ dotnet publish src\GachaChecklist -c Release -r win-x64 --self-contained false -
 ```
 
 To try a build without touching your real list or the Windows startup entry, set `GACHA_CHECKLIST_DATA` to another folder.
+
+## Release
+
+Push a version tag. GitHub Actions runs the tests, builds the exe with that version, and publishes the release.
+
+```powershell
+git tag v1.2.3
+git push origin v1.2.3
+```
